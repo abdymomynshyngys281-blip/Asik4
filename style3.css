@@ -1,0 +1,97 @@
+/* ==== Общий стиль ==== */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f5f6fa;
+  color: #2c3e50;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h5, h6 {
+  font-weight: 600;
+}
+
+/* ==== Navbar ==== */
+.navbar-brand {
+  font-size: 1.4rem;
+  letter-spacing: 1px;
+}
+.nav-link {
+  transition: color 0.3s ease;
+}
+.nav-link:hover {
+  color: #1abc9c !important;
+}
+
+/* ==== Projects ==== */
+.project-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: none;
+  border-radius: 10px;
+  overflow: hidden;
+}
+.project-card img {
+  border-bottom: 1px solid #eee;
+}
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+/* ==== Sidebar ==== */
+.sidebar-card {
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+.profile-img {
+  width: 150px;           /* сделал чуть больше */
+  height: 150px;
+  border-radius: 50%;     /* превращает квадрат в круг */
+  object-fit: cover;      /* обрезает лишнее */
+  border: 3px solid #1abc9c;
+  display: block;         /* чтобы margin работал */
+  margin: 0 auto;         /* центрирует картинку */
+}
+
+
+/* ==== Footer ==== */
+footer {
+  margin-top: auto;
+  font-size: 0.9rem;
+}
+
+/* ==== Media Queries ==== */
+
+/* Мобильные (до 600px) */
+@media (max-width: 600px) {
+  h2 {
+    font-size: 1.2rem;
+    text-align: center;
+  }
+  .nav-link {
+    text-align: center;
+    padding: 10px 0;
+  }
+  .profile-img {
+    width: 100px;
+    height: 100px;
+  }
+}
+
+/* Планшеты (601px – 1024px) */
+@media (min-width: 601px) and (max-width: 1024px) {
+  h2 {
+    font-size: 1.5rem;
+  }
+  .project-card {
+    font-size: 0.95rem;
+  }
+}
+
+/* Десктопы (от 1025px) */
+@media (min-width: 1025px) {
+  h2 {
+    font-size: 1.8rem;
+  }
+}
